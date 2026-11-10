@@ -5,6 +5,6 @@
 
   <project name="repack-scripts" path="scripts" remote="mozilla-partners" revision="master"/>
   <project name="build-tools" path="scripts/tools" remote="mozilla" revision="master"/>
-  <project name="enterprise-repacks" path="partners/moz" remote="mozilla-partners" revision="185db02acfc5bdbe86125f04c7f0d7b7e29225af"/>
+  <project name="enterprise-repacks" path="partners/moz" remote="mozilla-partners" revision="01a118750afc8448466bf9c8534a2a1646a982d4"/>
   <project name="enterprise-repacks-hosted" path="partners/hosted" remote="mozilla-partners" revision="32b4f3bda036c1da54fec34caafedd61b9471b81"/>
 </manifest>
